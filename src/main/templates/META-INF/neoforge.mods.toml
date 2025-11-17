@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="mywoods"
+version="1.0.0"
+displayName="MyWoods"
+authors="Unknown"
+description='''
+A woods mod.
+'''
+
+[[dependencies.mywoods]]
+modId="neoforge"
+type="required"
+versionRange="[21,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mywoods]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.8,1.22)"
+ordering="NONE"
+side="BOTH"

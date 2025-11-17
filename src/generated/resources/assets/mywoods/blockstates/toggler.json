@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "mywoods:block/toggler_off"
+    },
+    "lit=true": {
+      "model": "mywoods:block/toggler_on"
+    }
+  }
+}

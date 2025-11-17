@@ -1,0 +1,17 @@
+{
+  "item.mywoods.poplar_log": "Poplar Log",
+  "block.mywoods.poplar_log": "Poplar Log",
+  "item.mywoods.poplar_planks": "Poplar Planks",
+  "block.mywoods.poplar_planks": "Poplar Planks",
+  "item.mywoods.poplar_wood": "Poplar Wood",
+  "block.mywoods.poplar_wood": "Poplar Wood",
+  "item.mywoods.stripped_poplar_log": "Stripped Poplar Log",
+  "block.mywoods.stripped_poplar_log": "Stripped Poplar Log",
+  "block.mywoods.poplar_leaves": "Poplar Leaves",
+    "item.mywoods.poplar_leaves": "Poplar Leaves",
+
+  "block.mywoods.toggler": "Toggler",
+  "item.mywoods.toggler": "Toggler",
+
+  "tab.mywoods.title" : "My Woods"
+}
